@@ -40,7 +40,7 @@ jobs:
             dist/light/snake.svg?color_snake=#007c8c&color_dots=#ebf1f2,#b6e8c9,#6fd39a,#2fae66,#137a42
 
       - name: Stats card (dark)
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=dominik-deak&hide=commits,contribs&show=contributions&hide_rank=true&card_width=495&disable_animations=true&border_radius=6&bg_color=03060a&title_color=00f0ff&text_color=cfe9f0&icon_color=39ff88&border_color=12303a
@@ -50,7 +50,7 @@ jobs:
           core_version: ""
 
       - name: Stats card (light)
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=dominik-deak&hide=commits,contribs&show=contributions&hide_rank=true&card_width=495&disable_animations=true&border_radius=6&bg_color=fbfdfd&title_color=007c8c&text_color=1f2328&icon_color=137a42&border_color=cfe0e4
